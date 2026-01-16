@@ -1,0 +1,124 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff5ed;
+}
+
+.container {
+    background-color: #ffffff;
+    margin: 15px;
+    border-radius: 15px;
+    margin-top: 100px;
+    padding: 30px;
+}
+
+.header {
+    background-color: #cf2d2d;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 20px 0;
+}
+
+.header h1 {
+    color: #ffffff;
+    font-size: 35px;
+}
+
+.header a {
+    text-decoration: none;
+    color: #ffffff;
+
+}
+
+.menu{
+    display: inline-block;
+}
+
+.menu:hover{
+    color: #cb6c1e;
+}
+
+.legend {
+    background-color: #ffffff;
+    margin: 15px;
+    border-radius: 15px;
+}
+
+.img {
+    display: inline-block;
+    text-align: center;
+    width: 450px;
+    height: 450px;
+    margin: 35px;
+    border-radius: 13px;
+    transition: ease 0.5s;
+}
+
+.banner {
+    text-align: center;
+}
+
+.img:hover {
+    width: 480px;
+    height: 480px;
+}
+
+.title {
+    color: #cf2d2d;
+    border-bottom: 3px #cc2222 solid;
+    padding: 10px;
+
+}
+
+.offerings-text {
+    font-size: 20px;
+    background-color: #fffde8;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #ffcf40;
+    padding: 15px;
+}
+
+.table {
+    border: #cc2222;
+
+}
+
+.table thead th {
+    background-color: #f0524f;
+    color: #ffffff;
+}
+
+.table tbody tr:hover {
+    background-color: #eed2d2;
+}
+
+.ritual-list {
+    margin: 20px;
+    line-height: 1.5;
+}
+
+.ritual p{
+    font-size: 20px;
+    color: #d91a60;
+}
+
+.footer {
+    text-align: center;
+    background-color: #424242;
+    padding: 50px;
+    color: #ffffff;
+}
+
+.footer a {
+    margin: 10px;
+    display: inline-block;
+    color: #ffcf40;
+    text-decoration: none;
+}
